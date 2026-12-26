@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101c30">
+  <meta name="description" content="JickPay — your money, your world.">
+  <title>JickPay | Your money, your world</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#" aria-label="JickPay home">
+        <span class="brand-mark">J</span><span>Jick<span class="brand-accent">Pay</span></span>
+      </a>
+      <div class="sidebar-label">MENU</div>
+      <nav class="side-nav" aria-label="Main navigation">
+        <button class="nav-link active" data-page="home"><span class="nav-icon">⌂</span>Overview</button>
+        <button class="nav-link" data-page="wallets"><span class="nav-icon">▣</span>My wallets</button>
+        <button class="nav-link" data-page="cards"><span class="nav-icon">▤</span>Cards</button>
+        <button class="nav-link" data-page="activity"><span class="nav-icon">↕</span>Activity</button>
+      </nav>
+      <div class="sidebar-label tools-label">PREFERENCES</div>
+      <nav class="side-nav">
+        <button class="nav-link" data-page="profile"><span class="nav-icon">◉</span>My profile</button>
+        <button class="nav-link" data-page="help"><span class="nav-icon">?</span>Help & support</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="support-card">
+          <div class="support-icon">✦</div>
+          <strong>Need a hand?</strong>
+          <p>Our support team is here to help.</p>
+          <button class="support-button" data-action="support">Contact support <span>→</span></button>
+        </div>
+        <div class="user-mini">
+          <div class="avatar">JD</div>
+          <div><strong>JickPay Demo</strong><small>Preview account</small></div>
+          <span class="more">•••</span>
+        </div>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <button class="mobile-menu" id="menuToggle" aria-label="Open menu">☰</button>
+        <div class="breadcrumb">Workspace <span>/</span> <strong id="pageCrumb">Overview</strong></div>
+        <div class="top-actions">
+          <span class="demo-pill"><i></i> DEMO MODE</span>
+          <button class="icon-button" aria-label="Notifications" data-action="notifications">♧<b class="notification-dot"></b></button>
+          <div class="top-avatar">JD</div>
+        </div>
+      </header>
+
+      <div class="content">
+        <section class="page-section active" id="page-home">
+          <div class="welcome-row">
+            <div><p class="eyebrow" id="todayLabel">YOUR FINANCIAL SPACE</p><h1>Good day, <span>Jonathan</span> <span class="wave">✦</span></h1><p class="subheading">Here's what's happening with your money.</p></div>
+            <button class="date-chip" data-action="date">◷ <span id="dateText">Today</span></button>
+          </div>
+
+          <div class="hero-grid">
+            <article class="balance-card">
+              <div class="balance-top"><span>Total wallet balance</span><button class="visibility-button" id="toggleBalance" aria-label="Hide balance">◉</button></div>
+              <div class="balance-amount" id="totalBalance">GH₵ 12,450.80</div>
+              <div class="balance-foot"><span class="balance-change">↗ Demo account</span><span class="muted-light">Across your wallets</span></div>
+              <div class="balance-actions">
+                <button class="primary-light" data-action="add-money"><span>＋</span> Add money</button>
+                <button class="outline-light" data-action="send"><span>↗</span> Send money</button>
+                <button class="outline-light hide-small" data-action="exchange"><span>⇄</span> Exchange</button>
+              </div>
+              <div class="hero-decoration decor-one"></div><div class="hero-decoration decor-two"></div>
+            </article>
+            <article class="quick-card">
+              <div class="card-heading"><div><p class="eyebrow">QUICK ACCESS</p><h2>Move your money</h2></div><span class="sparkle">✧</span></div>
+              <div class="quick-actions">
+                <button class="quick-action" data-action="add-money"><span class="quick-icon mint">＋</span><strong>Add money</strong><small>Top up wallet</small></button>
+                <button class="quick-action" data-action="send"><span class="quick-icon blue">↗</span><strong>Send</strong><small>Transfer funds</small></button>
+                <button class="quick-action" data-action="withdraw"><span class="quick-icon violet">↙</span><strong>Withdraw</strong><small>Cash out</small></button>
+                <button class="quick-action" data-action="exchange"><span class="quick-icon amber">⇄</span><strong>Exchange</strong><small>Convert currency</small></button>
+              </div>
+            </article>
+          </div>
+
+          <div class="section-heading"><div><p class="eyebrow">YOUR MONEY, IN ONE PLACE</p><h2>My wallets</h2></div><button class="text-link" data-page-link="wallets">View all wallets <span>→</span></button></div>
+          <div class="wallet-grid">
+            <article class="wallet-card wallet-ghs"><div class="wallet-card-top"><span class="currency-icon">₵</span><span class="currency-code">GHS</span></div><p>Ghanaian cedi</p><h3>GH₵ 12,450.80</h3><span class="wallet-status"><i></i> Demo balance</span></article>
+            <article class="wallet-card"><div class="wallet-card-top"><span class="currency-icon usd">$</span><span class="currency-code">USD</span></div><p>US dollar</p><h3>$ 0.00</h3><span class="wallet-status muted-status">Not activated</span></article>
+            <article class="wallet-card"><div class="wallet-card-top"><span class="currency-icon gbp">£</span><span class="currency-code">GBP</span></div><p>British pound</p><h3>£ 0.00</h3><span class="wallet-status muted-status">Not activated</span></article>
+            <article class="wallet-card"><div class="wallet-card-top"><span class="currency-icon eur">€</span><span class="currency-code">EUR</span></div><p>Euro</p><h3>€ 0.00</h3><span class="wallet-status muted-status">Not activated</span></article>
+          </div>
+
+          <div class="lower-grid">
+            <section class="panel transactions-panel">
+              <div class="panel-heading"><div><p class="eyebrow">YOUR LATEST ACTIVITY</p><h2>Recent transactions</h2></div><button class="text-link" data-page-link="activity">See all <span>→</span></button></div>
+              <div class="transaction-list" id="recentTransactions">
+                <div class="transaction-row"><div class="transaction-symbol incoming">↓</div><div class="transaction-info"><strong>Wallet top up</strong><small>Today · 10:24 AM</small></div><div class="transaction-amount positive">+ GH₵ 500.00<small>Completed · Demo</small></div></div>
+                <div class="transaction-row"><div class="transaction-symbol outgoing">↗</div><div class="transaction-info"><strong>Transfer to Ama</strong><small>Yesterday · 4:12 PM</small></div><div class="transaction-amount">− GH₵ 120.00<small>Completed · Demo</small></div></div>
+                <div class="transaction-row"><div class="transaction-symbol exchange">⇄</div><div class="transaction-info"><strong>Currency exchange</strong><small>22 Dec 2026 · 1:05 PM</small></div><div class="transaction-amount">− GH₵ 250.00<small>Completed · Demo</small></div></div>
+              </div>
+            </section>
+            <section class="panel card-preview">
+              <div class="panel-heading"><div><p class="eyebrow">PAYMENTS, MADE SIMPLE</p><h2>Your JickPay card</h2></div><span class="soon-tag">COMING SOON</span></div>
+              <div class="virtual-card">
+                <div class="virtual-card-top"><span class="mini-brand"><b>J</b> JickPay</span><span class="card-wave">◔</span></div>
+                <div class="card-chip"></div>
+                <div class="card-number">•••• &nbsp; •••• &nbsp; •••• &nbsp; 0000</div>
+                <div class="virtual-card-bottom"><span>DEMO CARD</span><strong>VISA <i>●</i></strong></div>
+              </div>
+              <p class="card-note">Virtual cards will be available through an authorised card-issuing partner.</p>
+              <button class="manage-card" data-page-link="cards">Explore cards <span>→</span></button>
+            </section>
+          </div>
+          <p class="disclaimer">JickPay preview · All balances and transactions shown are fictional demo data. No real money is stored or transferred.</p>
+        </section>
+
+        <section class="page-section" id="page-wallets">
+          <div class="page-title"><p class="eyebrow">YOUR ACCOUNTS</p><h1>My wallets</h1><p class="subheading">See your balances across supported currencies.</p></div>
+          <div class="wallet-grid wallet-grid-page">
+            <article class="wallet-card wallet-ghs"><div class="wallet-card-top"><span class="currency-icon">₵</span><span class="currency-code">GHS</span></div><p>Ghanaian cedi</p><h3>GH₵ 12,450.80</h3><span class="wallet-status"><i></i> Demo balance</span></article>
+            <article class="wallet-card"><div class="wallet-card-top"><span class="currency-icon usd">$</span><span class="currency-code">USD</span></div><p>US dollar</p><h3>$ 0.00</h3><span class="wallet-status muted-status">Partner integration required</span></article>
+            <article class="wallet-card"><div class="wallet-card-top"><span class="currency-icon gbp">£</span><span class="currency-code">GBP</span></div><p>British pound</p><h3>£ 0.00</h3><span class="wallet-status muted-status">Partner integration required</span></article>
+            <article class="wallet-card"><div class="wallet-card-top"><span class="currency-icon eur">€</span><span class="currency-code">EUR</span></div><p>Euro</p><h3>€ 0.00</h3><span class="wallet-status muted-status">Partner integration required</span></article>
+          </div>
+          <div class="info-banner"><span>ⓘ</span><div><strong>Multi-currency wallets are planned</strong><p>Foreign-currency accounts will only be activated after JickPay connects to an appropriately authorised financial partner.</p></div></div>
+        </section>
+
+        <section class="page-section" id="page-cards">
+          <div class="page-title"><p class="eyebrow">PAY WITH JICKPAY</p><h1>Cards</h1><p class="subheading">Manage your future virtual and physical payment cards.</p></div>
+          <div class="empty-feature"><div class="empty-icon">▤</div><h2>Your cards are on the way</h2><p>JickPay card services are planned. Issuance will depend on an authorised card partner and eligibility checks.</p><button class="button-primary" data-action="notify-cards">Notify me when available</button></div>
+        </section>
+
+        <section class="page-section" id="page-activity">
+          <div class="page-title"><p class="eyebrow">MONEY MOVEMENT</p><h1>Activity</h1><p class="subheading">A preview of your recent wallet activity.</p></div>
+          <section class="panel"><div class="panel-heading"><h2>All transactions</h2><span class="demo-pill"><i></i> DEMO DATA</span></div><div class="transaction-list">
+            <div class="transaction-row"><div class="transaction-symbol incoming">↓</div><div class="transaction-info"><strong>Wallet top up</strong><small>26 Dec 2026 · 10:24 AM</small></div><div class="transaction-amount positive">+ GH₵ 500.00<small>Completed · Demo</small></div></div>
+            <div class="transaction-row"><div class="transaction-symbol outgoing">↗</div><div class="transaction-info"><strong>Transfer to Ama</strong><small>25 Dec 2026 · 4:12 PM</small></div><div class="transaction-amount">− GH₵ 120.00<small>Completed · Demo</small></div></div>
+            <div class="transaction-row"><div class="transaction-symbol exchange">⇄</div><div class="transaction-info"><strong>Currency exchange</strong><small>22 Dec 2026 · 1:05 PM</small></div><div class="transaction-amount">− GH₵ 250.00<small>Completed · Demo</small></div></div>
+          </div></section>
+        </section>
+
+        <section class="page-section" id="page-profile">
+          <div class="page-title"><p class="eyebrow">ACCOUNT SETTINGS</p><h1>My profile</h1><p class="subheading">Your JickPay preview profile.</p></div>
+          <div class="panel profile-panel"><div class="profile-avatar">JD</div><div><h2>JickPay Demo User</h2><p>Preview account · Not verified</p></div><span class="soon-tag">DEMO PROFILE</span></div>
+          <div class="info-banner"><span>ⓘ</span><div><strong>Account registration comes in Stage 2</strong><p>Secure sign-up, login, password recovery and identity verification will be added before any real financial services are enabled.</p></div></div>
+        </section>
+
+        <section class="page-section" id="page-help">
+          <div class="page-title"><p class="eyebrow">WE'RE HERE TO HELP</p><h1>Help & support</h1><p class="subheading">Get help with the JickPay preview.</p></div>
+          <div class="empty-feature"><div class="empty-icon">?</div><h2>How can we help?</h2><p>Customer support channels will be added before public launch.</p><button class="button-primary" data-action="support">Contact support</button></div>
+        </section>
+      </div>
+      <nav class="mobile-bottom-nav" aria-label="Mobile navigation">
+        <button class="active" data-page="home"><span>⌂</span>Home</button><button data-page="wallets"><span>▣</span>Wallets</button><button data-page="cards"><span>▤</span>Cards</button><button data-page="activity"><span>↕</span>Activity</button><button data-page="profile"><span>◉</span>Profile</button>
+      </nav>
+    </main>
+  </div>
+
+  <div class="modal-backdrop" id="modalBackdrop" aria-hidden="true">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalClose" aria-label="Close">×</button>
+      <div class="modal-icon" id="modalIcon">✦</div>
+      <p class="eyebrow">JICKPAY PREVIEW</p>
+      <h2 id="modalTitle">Feature preview</h2>
+      <p id="modalMessage">This feature will be available in a future development stage.</p>
+      <button class="button-primary modal-confirm" id="modalConfirm">Got it</button>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
