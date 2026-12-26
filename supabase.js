@@ -1,10 +1,12 @@
-// JickPay browser-side Supabase client.
-// The publishable key is intended for browser use. Never put a secret/service-role key here.
+
+// JickPay Supabase configuration
+
 const SUPABASE_URL = "https://ldjnbxbhvfsotsijknwq.supabase.co";
-const SUPABASE_PUBLISHABLE_KEY = "sb_publishable_zIXUka4NlPwDoFkhkexjSA_QGJw5Q1K";
+
+const SUPABASE_PUBLISHABLE_KEY = "PASTE_THE_COMPLETE_PUBLISHABLE_KEY_HERE";
 
 if (!window.supabase || !window.supabase.createClient) {
-  console.error("Supabase library did not load. Check your internet connection.");
+  console.error("Supabase library failed to load.");
   window.jickpaySupabase = null;
 } else {
   window.jickpaySupabase = window.supabase.createClient(
