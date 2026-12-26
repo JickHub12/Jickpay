@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101c30">
+  <meta name="description" content="JickPay — your money, your world.">
+  <title>JickPay | Your money, your world</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <main id="authView" class="auth-shell">
+    <section class="auth-brand">
+      <a class="brand" href="#"><span class="brand-mark">J</span><span>Jick<span class="brand-accent">Pay</span></span></a>
+      <div class="auth-promo">
+        <p class="eyebrow">YOUR MONEY. YOUR WORLD.</p>
+        <h1>Move money with more freedom.</h1>
+        <p>One simple place to explore your wallets, track activity and manage your money.</p>
+        <div class="promo-points">
+          <div><b>✓</b> Multiple currency wallets</div>
+          <div><b>✓</b> A clear view of your activity</div>
+          <div><b>✓</b> Designed for a connected world</div>
+        </div>
+      </div>
+      <div class="auth-foot">© 2026 JickPay. All rights reserved.</div>
+    </section>
+
+    <section class="auth-panel">
+      <div class="auth-card">
+        <div class="mobile-brand">
+          <a class="brand" href="#"><span class="brand-mark">J</span><span>Jick<span class="brand-accent">Pay</span></span></a>
+        </div>
+        <div class="auth-tabs">
+          <button class="auth-tab active" id="showLogin" type="button">Log in</button>
+          <button class="auth-tab" id="showSignup" type="button">Create account</button>
+        </div>
+
+        <section id="loginPanel">
+          <h2>Welcome back</h2>
+          <p class="muted">Log in to continue to your JickPay account.</p>
+          <form id="loginForm">
+            <label for="loginEmail">Email address</label>
+            <input id="loginEmail" type="email" autocomplete="email" placeholder="you@example.com" required>
+            <label for="loginPassword">Password</label>
+            <input id="loginPassword" type="password" autocomplete="current-password" placeholder="Enter your password" required>
+            <button class="button-primary full-button" id="loginButton" type="submit">Log in</button>
+          </form>
+          <div class="auth-divider"><span>OR CONTINUE WITH</span></div>
+          <button class="google-button" id="googleLogin" type="button"><span class="google-icon">G</span> Continue with Google</button>
+          <button class="text-button" id="forgotPassword" type="button">Forgot your password?</button>
+          <p class="auth-legal">By continuing, you agree to JickPay's terms and privacy policy. JickPay is currently in demo/development mode. Real-money services are not enabled.</p>
+        </section>
+
+        <section id="signupPanel" class="hidden">
+          <h2>Create your account</h2>
+          <p class="muted">Join JickPay and set up your profile.</p>
+          <form id="signupForm">
+            <label for="signupName">Full name</label>
+            <input id="signupName" type="text" autocomplete="name" placeholder="Your full name" required>
+            <label for="signupPhone">Phone number <span class="optional">(optional)</span></label>
+            <input id="signupPhone" type="tel" autocomplete="tel" placeholder="+233...">
+            <label for="signupEmail">Email address</label>
+            <input id="signupEmail" type="email" autocomplete="email" placeholder="you@example.com" required>
+            <label for="signupPassword">Password</label>
+            <input id="signupPassword" type="password" autocomplete="new-password" minlength="8" placeholder="At least 8 characters" required>
+            <button class="button-primary full-button" id="signupButton" type="submit">Create account</button>
+          </form>
+          <div class="auth-divider"><span>OR SIGN UP WITH</span></div>
+          <button class="google-button" id="googleSignup" type="button"><span class="google-icon">G</span> Sign up with Google</button>
+          <p class="auth-legal">By creating an account, you agree to JickPay's terms and privacy policy. JickPay is currently in demo/development mode. Real-money services are not enabled.</p>
+        </section>
+        <p id="authMessage" class="form-message" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+
+  <main id="appView" class="app-shell hidden">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#"><span class="brand-mark">J</span><span>Jick<span class="brand-accent">Pay</span></span></a>
+      <p class="sidebar-label">MENU</p>
+      <nav class="side-nav">
+        <button class="nav-link active" data-page="overview"><span class="nav-icon">⌂</span> Overview</button>
+        <button class="nav-link" data-page="wallets"><span class="nav-icon">▣</span> Wallets</button>
+        <button class="nav-link" data-page="activity"><span class="nav-icon">↔</span> Activity</button>
+        <button class="nav-link" data-page="profile"><span class="nav-icon">◎</span> My profile</button>
+        <button class="nav-link" data-page="help"><span class="nav-icon">?</span> Help & support</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="support-card"><div class="support-icon">✦</div><strong>Need a hand?</strong><p>Our support team is here to help you.</p></div>
+        <div class="user-mini"><div class="avatar" id="sideInitials">JP</div><div class="user-mini-copy"><strong id="sideName">JickPay user</strong><small id="sideEmail">Loading account...</small></div><button class="signout-mini" id="sideSignout" type="button" aria-label="Sign out">↪</button></div>
+      </div>
+    </aside>
+
+    <section class="main-area">
+      <header class="topbar">
+        <button class="mobile-menu" id="mobileMenu" type="button" aria-label="Open menu">☰</button>
+        <div class="breadcrumb">JickPay <span>/</span> <strong id="breadcrumbPage">Overview</strong></div>
+        <div class="top-actions"><span class="status-pill"><i></i> DEMO MODE</span><div class="top-avatar" id="topInitials">JP</div><button class="signout-button" id="topSignout" type="button">Sign out</button></div>
+      </header>
+
+      <div class="content">
+        <section class="page-section active" id="page-overview">
+          <div class="welcome-row"><div><p class="eyebrow">YOUR FINANCIAL SPACE</p><h1>Hello, <span id="welcomeName">there</span> <span class="wave">✦</span></h1><p class="subheading">Here's an overview of your JickPay account.</p></div><div class="date-chip" id="todayDate">Your dashboard</div></div>
+          <div class="hero-grid">
+            <div class="balance-card"><div class="hero-decoration decor-one"></div><div class="hero-decoration decor-two"></div><div class="balance-top"><span>Total wallet balance</span><span class="demo-label">● DEMO BALANCE</span></div><div class="balance-amount" id="totalBalance">GH₵ 0.00</div><div class="balance-foot"><span class="muted-light">Illustrative balance only</span><span class="balance-change">Demo account</span></div><div class="balance-actions"><button class="primary-light" data-action="add">＋ Add money</button><button class="outline-light" data-action="send">↗ Send</button></div></div>
+            <div class="quick-card"><div class="card-heading"><h2>Quick actions</h2><span class="sparkle">✦</span></div><div class="quick-actions">
+              <button class="quick-action" data-action="add"><span class="quick-icon mint">＋</span><strong>Add money</strong><small>Coming soon</small></button>
+              <button class="quick-action" data-action="send"><span class="quick-icon blue">↗</span><strong>Send money</strong><small>Coming soon</small></button>
+              <button class="quick-action" data-action="exchange"><span class="quick-icon violet">⇄</span><strong>Exchange</strong><small>Coming soon</small></button>
+              <button class="quick-action" data-action="withdraw"><span class="quick-icon amber">↓</span><strong>Withdraw</strong><small>Coming soon</small></button>
+            </div></div>
+          </div>
+          <div class="section-heading"><div><p class="eyebrow">YOUR MONEY</p><h2>My wallets</h2></div><button class="text-link" data-goto="wallets">View all wallets →</button></div>
+          <div class="wallet-grid" id="overviewWallets"><div class="empty-note">Loading wallets...</div></div>
+          <div class="lower-grid">
+            <div class="panel"><div class="panel-heading"><div><p class="eyebrow">LATEST UPDATES</p><h2>Recent activity</h2></div><button class="text-link" data-goto="activity">View all →</button></div><div class="transaction-list" id="recentTransactions"><div class="empty-note">Loading activity...</div></div></div>
+            <div class="panel"><div class="panel-heading"><div><p class="eyebrow">COMING SOON</p><h2>JickPay card</h2></div><span class="soon-tag">NOT ACTIVE</span></div><div class="virtual-card"><div class="virtual-card-top"><span class="mini-brand"><b>J</b> JickPay</span><span>VISA</span></div><div class="card-chip"></div><div class="card-number">•••• &nbsp; •••• &nbsp; •••• &nbsp; ••••</div><div class="virtual-card-bottom"><span>YOUR NAME<br><strong>JICKPAY USER</strong></span><span>VALID THRU<br><strong>••/••</strong></span></div></div><p class="card-note">Card services are not available yet. This is a design preview, not a payment card.</p></div>
+          </div>
+          <p class="disclaimer">DEMO MODE: Balances and features shown here are not real money or financial services. Do not deposit funds.</p>
+        </section>
+
+        <section class="page-section" id="page-wallets"><div class="page-title"><p class="eyebrow">CURRENCY ACCOUNTS</p><h1>My wallets</h1><p class="subheading">Your available currency wallet records.</p></div><div class="wallet-grid wallet-grid-page" id="allWallets"><div class="empty-note">Loading wallets...</div></div><div class="info-banner"><span>ⓘ</span><div><strong>About JickPay wallets</strong><p>Wallets are currently account records for development and testing. They do not hold, receive or transfer real funds.</p></div></div></section>
+
+        <section class="page-section" id="page-activity"><div class="page-title"><p class="eyebrow">ACCOUNT HISTORY</p><h1>Activity</h1><p class="subheading">A record of activity associated with your account.</p></div><div class="panel"><div class="panel-heading"><h2>Transactions</h2><span class="soon-tag">DEMO</span></div><div class="transaction-list" id="allTransactions"><div class="empty-note">Loading activity...</div></div></div></section>
+
+        <section class="page-section" id="page-profile"><div class="page-title"><p class="eyebrow">PERSONAL DETAILS</p><h1>My profile</h1><p class="subheading">Your JickPay account information.</p></div><div class="panel profile-panel"><div class="profile-avatar" id="profileInitials">JP</div><div class="profile-copy"><h2 id="profileName">JickPay user</h2><p id="profileEmail">Loading...</p><p id="profilePhone">Phone number not added</p></div><span class="soon-tag" id="kycStatus">KYC NOT STARTED</span></div><div class="info-banner"><span>ⓘ</span><div><strong>Identity verification</strong><p>Identity verification is not active in this development version. Do not submit identity documents here.</p></div></div></section>
+
+        <section class="page-section" id="page-help"><div class="page-title"><p class="eyebrow">WE'RE HERE TO HELP</p><h1>Help & support</h1><p class="subheading">Find help with your JickPay account.</p></div><div class="empty-feature"><div class="empty-icon">?</div><h2>Support is coming soon</h2><p>For now, use the account email associated with your JickPay login. Do not send passwords, verification codes or banking details to anyone.</p></div></section>
+      </div>
+    </section>
+    <nav class="mobile-bottom-nav">
+      <button class="active" data-page="overview"><span>⌂</span>Home</button><button data-page="wallets"><span>▣</span>Wallets</button><button data-page="activity"><span>↔</span>Activity</button><button data-page="profile"><span>◎</span>Profile</button>
+    </nav>
+  </main>
+
+  <div class="modal-backdrop" id="modalBackdrop"><div class="modal"><button class="modal-close" id="modalClose" type="button" aria-label="Close">×</button><div class="modal-icon">✦</div><p class="eyebrow">JICKPAY PREVIEW</p><h2 id="modalTitle">Coming soon</h2><p id="modalText">This feature is not available in the current demo.</p><button class="button-primary modal-confirm" id="modalConfirm" type="button">Got it</button></div></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="supabase.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
